@@ -2,10 +2,13 @@ In the simplest case, a typical file structure would be something like this:
 
 ```
 Folder
-  |
+  └ River Dee.CD3
+  └ River Dee.AM  (optional)
+  └ River Dee.ohp
+  └ River Dee analysis report.txt
+```
 
-
-An Open Hydrology project file (*.ohp) could look like this:
+The Open Hydrology project file (`*.ohp`) could look like this:
 
 ```ini
 [subject_site]
