@@ -31,4 +31,12 @@ am_file = River Dee.AM
 
 We probably should be using the [configobj package] [1] to parse this to enable advanced ini-file features.
 
+A typical workflow would be:
+
+1. Open CD3 file in Open Hydrology software package
+2. Analyses are run with default (i.e. best practice) settings
+3. ohp file is automatically generated with default settings
+4. If user makes different choices → ohp file is updated accordingly
+5. User generates report containing all input parameters, details on methods and results.
+
 [1]: https://pypi.python.org/pypi/configobj
