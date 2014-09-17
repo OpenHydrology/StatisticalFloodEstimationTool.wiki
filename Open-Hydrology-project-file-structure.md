@@ -9,7 +9,8 @@ am_file = River Dee.AM
 [analysis]
 
   [[qmed]]
-; One of: default (best available), amax_records, descriptors, descriptors1999, area, channel_width
+; One of: default (best available), amax_records, descriptors, 
+; descriptors1999, area, channel_width
   method = default
 ; default (best available) or user-specified NRFA catchment number
   donor = default
