@@ -1,3 +1,10 @@
+In the simplest case, a typical file structure would be something like this:
+
+```
+Folder
+  |
+
+
 An Open Hydrology project file (*.ohp) could look like this:
 
 ```ini
