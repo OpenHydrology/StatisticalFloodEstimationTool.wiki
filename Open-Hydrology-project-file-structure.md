@@ -14,6 +14,7 @@ The Open Hydrology project file (`*.ohp`) could look like this:
 [subject_site]
 ; File paths relative to project file
 cd3_file = River Dee.CD3
+csv_file = 
 am_file = River Dee.AM
 
 [analysis]
