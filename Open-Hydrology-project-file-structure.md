@@ -2,8 +2,8 @@ In the simplest case, a typical file structure would be something like this:
 
 ```
 Folder
-  └ River Dee.CD3
-  └ River Dee.AM  (optionally)
+  └ River Dee.CD3  (alternatively: .csv)
+  └ River Dee.AM   (optionally)
   └ River Dee.ohp
   └ River Dee analysis report.txt
 ```
