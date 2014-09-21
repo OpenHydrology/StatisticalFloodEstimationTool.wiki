@@ -1,4 +1,4 @@
-The proposed file structure would be something like the below.  The proposed structure is flexible and expandable allowing for example a FGC to imported/exported between projects or even the expanse of the software to allow a catchment to be assessed for low flows, flood flows etc within one project file.
+The proposed file structure would be something like the below.  The proposed structure is flexible and expandable allowing for example a FGC to be imported/exported between projects or even the expansion of the software to allow a catchment to be assessed for low flows, flood flows etc within one project file.
 
 ```
 Folder - (Future development to zip this folder and call it a Open Hydrology project file (`*.ohp`))
