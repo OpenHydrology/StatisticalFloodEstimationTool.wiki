@@ -88,7 +88,7 @@ A typical workflow would be:
 1. Open CD3 file in Open Hydrology software package (or start with blank session and manually enter values)
 2. Analyses are run with default (i.e. best practice) settings with all calculations and parameters stored in the catchment, qmed and fgc objects (not gui text fields)
 3. User adds comments/tweaks application of methods and makes decisions
-4. User saves ohp file (for now folder) with all comments and user decisions saved to the ini.  In effect saving the catchment, qmed and fgc objects.  The catchment cds, pot and am are saved to the appropriate files.  Cds can be saved using cd3 or csv format.  A md5 can also be written.
+4. User saves ohp file (for now folder) with all comments and user decisions saved to the ini.  In effect saving the catchment, qmed and fgc objects {faph: "objects" is a bit vague, we should be saving input data/parameters only}.  The catchment cds, pot and am are saved to the appropriate files.  Cds can be saved using cd3 or csv format.  A md5 can also be written.
 4. If user makes different choices → ohp file (folder) is updated accordingly
 5. User generates report containing all input parameters, details on methods and results.
 
