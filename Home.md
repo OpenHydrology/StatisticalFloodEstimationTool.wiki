@@ -4,6 +4,6 @@ This project is to develop an opensource implementation of the [Flood Estimation
 
 This software tool is currently in early development and there are a large number of tasks which are yet to be completed before it can be ready for use.
 
-If you are interested in getting involved, please get involved or contact one of the existing development team at [LinkedIn](https://www.linkedin.com/company/4842016?trk=vsrp_companies_res_name&trkInfo=VSRPsearchId%3A992873911417982083501%2CVSRPtargetId%3A4842016%2CVSRPcmpt%3Aprimary), [email](http://open-hydrology.68867.x6.nabble.com/) or Twitter (@OpenHydrology)
+If you are interested in getting involved, please get involved or contact one of the existing development team at [LinkedIn](https://www.linkedin.com/company/4842016?trk=vsrp_companies_res_name&trkInfo=VSRPsearchId%3A992873911417982083501%2CVSRPtargetId%3A4842016%2CVSRPcmpt%3Aprimary) or Twitter (@OpenHydrology)
 
 [1]: http://explore.bl.uk/primo_library/libweb/action/dlDisplay.do?vid=BLVU1&afterPDS=true&institution=BL&docId=BLL01009750271 "Flood Estimation Handbook British Library record"
