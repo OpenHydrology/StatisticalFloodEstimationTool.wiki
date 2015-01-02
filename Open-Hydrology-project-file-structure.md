@@ -15,56 +15,38 @@ Folder - (Future development to zip this folder and call it a Open Hydrology pro
 The Open Hydrology project file (`*.ini`) could look like this:
 
 ```ini
+Software = "Statistical Flood Estimation Tool, Open Hydrology"
+Version = 0.0.2
+Date saved = Fri Jan  2 21:22:25 2015
+User = nut67271
+Catchment_name = River Name at Location (####)
 [File paths]
-; File paths relative to project file
-cds_file = River Dee.CD3
-am_file = River Dee.AM
-pot_file = River Dee.POT
-checksum = River Dee.md5
-
+ini_file = River Name.ini
+cds_file = River Name.cd3
+am_file = River Name.am
+pot_file = River Name.pt
+markdown_analysis_report = River Name.md
+checksum = River Name.md5
 [Supplementary information]
-catchment_description = ""
-purpose = ""
-authors_notes = ""
-author_signature = ""
-checkers_notes = ""
-checker_signature = ""
-channel_witdth = 1.0
-
-[Cds_comments]
-outlet_ngr = ""
-centroid_ngr = ""
-dtm_area = ""
-altbar = ""
-apsbar = ""
-apsvar = ""
-bfihost = ""
-dplbar = ""
-dpsbar = ""
-farl = ""
-fpext = ""
-ldp = ""
-propwet = ""
-rmed_1h = ""
-rmed_1d = ""
-rmed_2d = ""
-saar = ""
-saar4170 = ""
-sprhost = ""
-urbconc1990 = ""
-urbext1990 = ""
-urbloc1990 = ""
-urbconc2000 = ""
-urbext2000 = ""
-urbloc2000 = ""
+catchment = Catchment
+location = location
+purpose = State purpose of assessment
+authors_notes = Author's notes
+author_signature = Not signed
+checkers_notes = Checkers's notes
+checker_signature = Not signed
+cds_notes = Your notes
 [Analysis]
 [[qmed]]
-comment = ""
-user_supplied_qmed = 0.0
-estimate_method = default
+comment = Notes on QMED
+user_supplied_qmed = -
+estimate_method = amax_records
+donor_station_limit = 5
+donor_search_limit = 500.0
 donor_method = default
-donor = 1001, 1002
-adjust for urbanisation = True
+idw_weight = 3
+adopted_donors = Oykel at Easter Turnaig (3003), Alness at Alness (4003), Inver at Little Assynt (95001), Bran at Dosmucheran (4006), Meig at Glenmeanie (4005)
+keep_rural = True
 urban_method = default
 [[fgc]]
 comment = ""
@@ -86,10 +68,10 @@ This will be done using the [configobj package] [1] to parse this to enable adva
 A typical workflow would be:
 
 1. Open CD3 file in Open Hydrology software package (or start with blank session and manually enter values)
-2. Analyses are run with default (i.e. best practice) settings with all calculations and parameters stored in the catchment, qmed and fgc objects (not gui text fields)
-3. User adds comments/tweaks application of methods and makes decisions
-4. User saves ohp file (for now folder) with all comments and user decisions saved to the ini.  In effect saving the catchment, qmed and fgc objects {faph: "objects" is a bit vague, we should be saving input data/parameters only}.  The catchment cds, pot and am are saved to the appropriate files.  Cds can be saved using cd3 or csv format.  A md5 can also be written.
+2. Analyses are run with default (i.e. best practice) settings with all calculations undertaken using the floodestimation library
+3. User adds comments/tweaks application of methods and makes decisions.
+4. User saves ohp file which is a zipped archive of above files with all comments and user decisions saved to the ini.  The user has the choice to write the files to a directory therefore not archiving, this would faciliate the use of version control software.  The catchment cds, pot and am are saved to the appropriate files.  Cds can be saved using cd3 or csv format.  A md5 can also be written.  Comments on changes to cds stored within the comments area at the end of the cd3  file format.
 4. If user makes different choices → ohp file (folder) is updated accordingly
-5. User generates report containing all input parameters, details on methods and results.
+5. User generates report containing all input parameters, details on methods and results (using a method based on the Auto - Hydrology library.
 
 [1]: https://pypi.python.org/pypi/configobj
